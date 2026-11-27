@@ -1,0 +1,4 @@
+Validação realizada automaticamente no ambiente de criação:
+- make clean all: sucesso; gcc -std=c11 -Wall -Wextra -O2; sem avisos.
+- Teste smoke de um nó: servidor UDP, join x i, show, search no próprio identificador, leave, exit: sucesso (return code 0).
+- Não testado: adesão de múltiplos nós, pesquisa distribuída, saída de nós intermédios, recuperação de falhas.
